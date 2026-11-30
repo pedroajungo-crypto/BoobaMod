@@ -1,0 +1,16 @@
+/* TurboWarp's compiled editor styles are included by its official JavaScript bundle. */
+
+html.tw-mobile, html.tw-mobile body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: #d9e3f2;
+}
+
+html.tw-mobile #app {
+  position: relative;
+  transform-origin: top left;
+  touch-action: manipulation;
+}
